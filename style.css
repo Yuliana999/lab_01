@@ -1,0 +1,32 @@
+.black{
+    color: black;
+    background: rgb(214, 214, 214);
+}
+
+.red{
+    color: red;
+    background: rgb(214, 214, 214);
+}
+
+pre{
+    
+    background: rgb(214, 214, 214);
+
+}
+
+.red2{
+    color: rgba(255, 0, 0, 0.63);
+}
+
+span {
+    margin-left: 5px;
+    padding: 5px;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+}
